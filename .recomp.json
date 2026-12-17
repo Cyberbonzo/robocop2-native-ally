@@ -1,0 +1,29 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "RoboCop 2",
+  "system": "Arcade",
+  "type": "recomp",
+  "project": "RoboCop 2 for ROG Ally",
+  "status": "in-progress",
+  "targets": [
+    "Linux"
+  ],
+  "original": {
+    "region": "USA",
+    "revision": "v0.05"
+  },
+  "approach": "Translates the Motorola 68000 game program to x86-64 at build time with FBNeo board support and an SDL2 frontend.",
+  "maintainers": [
+    {
+      "name": "Cyberbonzo",
+      "link": "https://github.com/Cyberbonzo"
+    }
+  ],
+  "links": [
+    {
+      "label": "FBNeo",
+      "url": "https://github.com/finalburnneo/FBNeo"
+    }
+  ],
+  "notes": "Uses the robocop2ua program. Stage 1 was tested. Later stages, two-player mode and some right-edge scenery transitions still need review."
+}
